@@ -11,7 +11,7 @@ I regularly practice coding problems and upload my solutions to track my progres
 
 ## 👨‍💻 About This Repository
 
-- **Language:** Java ☕
+- **Language:** Java ☕, c++
 - **Platform:** LeetCode
 - **Focus:** Data Structures and Algorithms
 - **Purpose:** Coding practice, interview preparation, and improving problem-solving skills.
@@ -100,7 +100,7 @@ I also track execution time and memory usage through LeetSync.
 
 ## 🛠️ Technologies & Tools
 
-- Java
+- Java,c++
 - LeetCode
 - Git & GitHub
 - LeetSync
